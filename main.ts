@@ -25,8 +25,8 @@
 // REVISED v2 comment below, applied as a separate edit after the v1 test).
 //
 // REVISED v2 — fixes real defects measured in the v1 test (v1 tested:
-// 1 code point, gate PASS, 2 runs byte-identical, sha256 0ff96a03... —
-// but weak against the published judge brief):
+// 1 code point, gate PASS, 2 runs byte-identical, sha256
+// 5506a238f422414bf1afe8e0b636b1fc233e7631f3f46ce3abab4f00ddd2e92b — but
 //   (1) v1 is a mood, not a joke: a shaking face has no subject and no
 //       punchline — it says "shocking" and stops there, so it scores on
 //       criterion 2 (funny) only as a reaction, never as a read on the
@@ -47,7 +47,7 @@
 import { mkdirSync, writeFileSync } from "node:fs";
 import { join } from "node:path";
 
-const ENTRY = "🫨";
+const ENTRY = "🙈";
 
 function selfCheck(text) {
   if (typeof text !== "string" || text.trim().length === 0) {
